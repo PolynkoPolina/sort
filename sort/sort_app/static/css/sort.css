@@ -1,0 +1,94 @@
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background-color: rgb(28, 28, 43);
+}
+
+main{
+    display: flex;
+    flex-direction: column;
+    gap: 2vh;
+    width: 95vw;
+    height: 90vh;
+    overflow: hidden;
+    border-radius: 2rem;
+    background-color: rgb(52, 52, 77);
+}
+
+*{
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.main-div{
+    display: flex;
+    justify-content: space-between;
+    gap: 0.5vw;
+    width: 100%;
+    align-items: end;
+    padding: 20vh 2vw 0vh 2vw;
+    height: 95%;
+}
+
+
+.block{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: end;
+    gap: 2vh;
+    height: 70vh;
+    width: 12vw;
+    color: rgb(192, 192, 187);
+    font-size: 1.6rem;
+}
+
+.column{
+    background-image: linear-gradient(rgb(231, 59, 140), rgb(161, 37, 185));
+    width: 100%;
+    border-radius: 0.7rem 0.7rem 0rem 0rem;
+}
+
+
+.max-height div {
+    background-image: linear-gradient(rgb(27, 216, 169), rgb(15, 146, 37));
+    box-shadow: 0px 0px 10px rgb(65, 218, 245, 40%);
+}
+
+.max-height span{
+    color: rgb(15, 146, 37);
+}
+
+
+.sorted div {
+    background-image: linear-gradient(rgb(114, 48, 51), rgb(82, 23, 28));
+}
+
+.sorted span{
+    text-decoration: line-through;
+    color: rgb(114, 48, 51);
+}
+
+.sorted{
+    transform: scale(90%);
+    transition-duration: 250ms;
+}
+
+
+.sorting-now div {
+    background-image: linear-gradient(rgb(33, 176, 219), rgb(23, 168, 194));
+    box-shadow: 0px 2px 30px rgba(71, 249, 255, 0.452);
+}
+.sorting-now span{
+    color: rgb(23, 168, 194);
+}
+.sorting-now{
+    transform: scale(110%);
+    transition-duration: 250ms;
+}
+
+
